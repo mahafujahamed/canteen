@@ -1,0 +1,44 @@
+/* assets/css/style.css - minimal beautiful styling */
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#f97316;
+  --muted:#6b7280;
+  --maxw:1100px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:var(--maxw);margin:0 auto;padding:24px}
+.site-header{background:linear-gradient(90deg,#fff,#fff);box-shadow:0 1px 6px rgba(20,20,30,0.05);}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:var(--accent);text-decoration:none;font-size:20px}
+.main-nav a{margin-left:16px;color:#222;text-decoration:none;font-weight:500}
+.admin-link{border:1px solid #eee;padding:6px 10px;border-radius:8px}
+
+.hero{display:flex;gap:24px;align-items:center;margin:24px 0;padding:28px;background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(12,15,25,0.04)}
+.hero h1{margin:0;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,15,25,0.04)}
+.food-image{height:140px;border-radius:8px;background:#eee;display:block;width:100%;object-fit:cover}
+.card h3{margin:8px 0 6px}
+.price{color:var(--accent);font-weight:700}
+
+.btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;text-decoration:none}
+.btn.small{padding:6px 10px;font-size:14px}
+.meta{color:var(--muted);font-size:13px}
+
+.order-modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.4);z-index:40}
+.order-modal .box{width:420px;background:white;padding:18px;border-radius:12px}
+.form-row{margin-bottom:10px}
+.form-row label{display:block;font-size:13px;margin-bottom:6px}
+.form-row input, .form-row textarea, .form-row select{width:100%;padding:8px;border-radius:8px;border:1px solid #e6e6e9}
+
+.status-pill{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:600}
+.status-Pending{background:#fff3cd;color:#9a6700}
+.status-Preparing{background:#cff4fc;color:#0b7285}
+.status-Ready{background:#d1fae5;color:#065f46}
+.status-Completed{background:#e9ecef;color:#495057}
+
+footer.site-footer{padding:18px 0;text-align:center;color:var(--muted);margin-top:26px}
